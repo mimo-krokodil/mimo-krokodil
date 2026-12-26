@@ -2,7 +2,7 @@
   <img src="./banner.svg" alt="MimoKrokodil Cyber Banner" width="100%" />
 </p>
 
-# Hi, I'm MimoKrokodil-cyber 👋
+# Hi, I'm mimo-krokodil 👋
 
 ### Web & Technical Specialist
 
@@ -48,7 +48,7 @@ I'm interested in building, managing, and optimizing websites, combining web tec
 
 ### 📂 Featured Projects
 
-- **[mimo-krokodil-cyber](https://github.com/MimoKrokodil-cyber/mimo-krokodil-cyber)** ([Live Demo](https://mimokrokodil-cyber.github.io/mimo-krokodil-cyber/)) — 100% pure-code procedural cyberpunk crocodile animation (TypeScript, Canvas 2D, Vitest & GitHub Actions CI/CD to GitHub Pages)
+- **[mimo-krokodil-cyber](https://github.com/mimo-krokodil/mimo-krokodil-cyber)** ([Live Demo](https://mimo-krokodil.github.io/mimo-krokodil-cyber/)) — 100% pure-code procedural cyberpunk crocodile animation (TypeScript, Canvas 2D, Vitest & GitHub Actions CI/CD to GitHub Pages)
 - **WordPress Projects** — website installation and configuration
 - **Technical SEO** — website optimization and audits
 - **DevOps Learning Lab** — practical infrastructure experiments
