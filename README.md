@@ -2,57 +2,61 @@
   <img src="./banner.svg" alt="MimoKrokodil Cyber Banner" width="100%" />
 </p>
 
-# 👋 Hi, I'm a Junior DevOps Engineer
+# Hi, I'm MimoKrokodil-cyber 👋
 
-**Linux | Docker | Kubernetes | Bash | Python**
+### Web & Technical Specialist
 
-I'm an aspiring DevOps Engineer passionate about infrastructure, automation, containerization, and reliable software delivery.
+**WordPress | Technical SEO | Linux | Docker | Python**
 
-### 🚀 About Me
+I'm interested in building, managing, and optimizing websites, combining web technologies, search engine optimization, and infrastructure knowledge.
 
-- 🐧 Interested in Linux system administration
-- 🐳 Learning and working with Docker containers
-- ☸️ Exploring Kubernetes and container orchestration
-- 🛠️ Using Bash and Python for automation
-- 🔧 Working with Git and GitHub
-- 🎯 Building practical DevOps projects and growing my engineering skills
+### 💻 What I Do
 
-### 🧰 Tech Stack
+- 🌐 WordPress website installation and configuration
+- 🔍 On-page and technical SEO optimization
+- 🖥️ Website administration and maintenance
+- 🎨 Basic image editing with Adobe Photoshop
+
+### ⚙️ Technical Skills
+
+**Web & SEO**
+
+- WordPress
+- Technical SEO
+- On-page SEO
 
 **Programming & Scripting**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+- Python
+- JavaScript
+- Bash
 
-**Infrastructure & Containers**
+**Infrastructure & Tools**
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+- Linux
+- Git & GitHub
+- Docker
+- Kubernetes
 
-**Version Control**
+### 🚀 Currently Learning
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+- DevOps fundamentals
+- Containerization and orchestration
+- Infrastructure automation
+- CI/CD pipelines
+- Linux administration
 
 ### 📂 Featured Projects
 
-- **[mimo-krokodil-cyber](https://github.com/MimoKrokodil-cyber/mimo-krokodil-cyber)** — 100% pure-code procedural cyberpunk crocodile animation (TypeScript, Canvas 2D, Vitest & GitHub Actions CI/CD to GitHub Pages).
-- *More practical projects demonstrating my DevOps skills coming soon.*
+- **[mimo-krokodil-cyber](https://github.com/MimoKrokodil-cyber/mimo-krokodil-cyber)** ([Live Demo](https://mimokrokodil-cyber.github.io/mimo-krokodil-cyber/)) — 100% pure-code procedural cyberpunk crocodile animation (TypeScript, Canvas 2D, Vitest & GitHub Actions CI/CD to GitHub Pages)
+- **WordPress Projects** — website installation and configuration
+- **Technical SEO** — website optimization and audits
+- **DevOps Learning Lab** — practical infrastructure experiments
 
-### 🌱 Currently Growing
+### 🎯 My Goal
 
-- Linux administration
-- Docker and Kubernetes
-- Infrastructure automation
-- CI/CD pipelines
-- Cloud technologies
-
-### 📫 Connect
-
-- GitHub: https://github.com/MimoKrokodil-cyber
+To combine web technologies, technical optimization, and infrastructure skills to build reliable and efficient digital solutions.
 
 ---
 
-*Learning by building. Improving every day.*
+*Always learning. Always building. Always improving.*
