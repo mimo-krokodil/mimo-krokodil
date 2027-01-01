@@ -48,6 +48,7 @@ I'm interested in building, managing, and optimizing websites, combining web tec
 
 ### 📂 Featured Projects
 
+- **[infra-pulse-monitor](https://github.com/mimo-krokodil/infra-pulse-monitor)** — Real-time Uptime, Latency & SSL Observability service with Prometheus `/metrics`, live dark-mode dashboard, webhook alerts & Docker Compose
 - **[seo-docker-auditor](https://github.com/mimo-krokodil/seo-docker-auditor)** — Zero-dependency Technical SEO & Infrastructure Auditor (Python 3.11, WordPress detection, SSL/TTFB checks, non-root Docker container & GitHub Actions CI)
 - **[mimo-krokodil-cyber](https://github.com/mimo-krokodil/mimo-krokodil-cyber)** ([Live Demo](https://mimo-krokodil.github.io/mimo-krokodil-cyber/)) — 100% pure-code procedural cyberpunk crocodile animation (TypeScript, Canvas 2D, Vitest & GitHub Actions CI/CD to GitHub Pages)
 - **WordPress Projects** — website installation and configuration
